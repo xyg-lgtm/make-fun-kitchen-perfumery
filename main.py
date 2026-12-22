@@ -4,7 +4,8 @@ ENTRY = 'Golden Hour, Inspired-By (10 ml roller): base first — 6 ml jojoba oil
 
 
 def main() -> None:
-    print(ENTRY)
+    formatted = ENTRY.replace(": ", ":\n\n", 1)
+    print(formatted.replace("; ", ";\n", 2).replace(". ", ".\n\n"))
 
 
 if __name__ == "__main__":
