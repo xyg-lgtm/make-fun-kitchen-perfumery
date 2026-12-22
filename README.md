@@ -1,5 +1,7 @@
 # Kitchen Perfumery: An Inspired-by J'adore Recipe
-
+![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)
+![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/xyg-lgtm/make-fun-kitchen-perfumery/rank.svg)
+![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/xyg-lgtm/make-fun-kitchen-perfumery/reward.svg)
 make.fun contest entry by @xu-gg (GitHub: xugg0430-lang).
 
 - Contest: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e
