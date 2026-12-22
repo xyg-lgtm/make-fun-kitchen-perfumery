@@ -1,11 +1,16 @@
-"""Entry for make.fun contest: Kitchen Perfumery: An Inspired-by J'adore Recipe."""
+"""Print the Kitchen Perfumery contest entry exactly as stored in entry.txt."""
 
-ENTRY = 'Golden Hour, Inspired-By (10 ml roller): base first — 6 ml jojoba oil, 4 drops vanilla extract, 2 drops cedarwood oil, 1 drop blackberry fragrance oil, 1 drop musk fragrance oil; then heart — 3 drops jasmine, 2 drops rose, 2 drops freesia, 1 drop tuberose, 1 drop lily-of-the-valley, 1 drop orchid, 1 drop plum, 1 drop violet fragrance oils; top last — 3 drops bergamot, 2 drops mandarin, 2 drops pear, 1 drop melon, 1 drop peach, 1 drop magnolia fragrance oils. Roll gently to mix, macerate 7 days in a dark cupboard, shaking once daily. Patch-test one drop inside the elbow and wait 24 hours before wearing; stop if it itches or reddens.'
+from pathlib import Path
+
+TITLE = "Kitchen Perfumery: An Inspired-by J'adore Recipe"
 
 
 def main() -> None:
-    formatted = ENTRY.replace(": ", ":\n\n", 1)
-    print(formatted.replace("; ", ";\n", 2).replace(". ", ".\n\n"))
+    entry = Path(__file__).with_name("entry.txt").read_text(encoding="utf-8")
+    print(TITLE)
+    print("=" * len(TITLE))
+    print()
+    print(entry, end="")
 
 
 if __name__ == "__main__":
